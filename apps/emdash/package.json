@@ -1,7 +1,7 @@
 {
   "name": "emdash-blog",
   "private": true,
-  "version": "1.4.0",
+  "version": "1.7.0",
   "type": "module",
   "emdash": {
     "seed": "seed/seed.json"
@@ -10,14 +10,15 @@
     "build": "astro build"
   },
   "dependencies": {
-    "@astrojs/node": "11.1.11",
-    "@astrojs/react": "7.1.4",
-    "astro": "7.4.7",
-    "emdash": "1.4.0",
+    "@astrojs/node": "11.1.15",
+    "@astrojs/react": "7.1.9",
+    "astro": "7.4.14",
+    "emdash": "1.7.0",
     "react": "19.2.4",
     "react-dom": "19.2.4",
-    "@emdash-cms/sandbox-workerd": "0.9.6",
+    "@emdash-cms/sandbox-workerd": "0.9.9",
     "workerd": "1.20260730.1",
-    "kysely": "0.29.8"
+    "kysely": "0.29.9",
+    "lightningcss": "1.33.0"
   }
 }
