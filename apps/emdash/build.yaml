@@ -1,6 +1,6 @@
 image: emdash
-version: 1.4.0-xcloud.1
+version: 1.7.0-xcloud.1
 upstream: https://github.com/emdash-cms/emdash
-ref: emdash@1.4.0
-commit: 10beb8c5a99e41c3a8554b09ac5123c4dddc8d11
+ref: emdash@1.7.0
+commit: f01edae9d63ea0a86d4906601223c9fd222ed561
 dockerfile: Dockerfile
